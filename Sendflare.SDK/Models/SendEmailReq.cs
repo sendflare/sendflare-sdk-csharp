@@ -20,6 +20,11 @@ namespace Sendflare.SDK.Models
         [JsonPropertyName("body")]
         public string Body { get; set; }
 
+        /// <summary>The plain text version of the message.</summary>
+        [JsonPropertyName("text")]
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+        public string Text { get; set; }
+
         [JsonPropertyName("cc")]
         public List<string> CC { get; set; }
 

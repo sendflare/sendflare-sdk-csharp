@@ -177,6 +177,7 @@ Send an email.
   - `To` - Recipient email address
   - `Subject` - Email subject
   - `Body` - Email body content
+  - `Text` - The plain text version of the message (optional)
 
 **Returns:** `Task<SendEmailResp>`
 
